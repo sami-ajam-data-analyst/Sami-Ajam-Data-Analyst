@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Sami Ajam Khan! 👋
 
-<!--
-**sami-ajam-data-analyst/Sami-Ajam-Data-Analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | B.Tech CSE '27
 
-Here are some ideas to get you started:
+Passionate about transforming raw data into meaningful insights and supporting data-driven decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- SQL | Python
+- Microsoft Excel
+- Power BI | Tableau
+- Data Cleaning | Data Visualization | EDA
+
+### 🚀 Currently Working On
+- Real-world Data Analytics Projects
+- Interactive Power BI Dashboards
+- SQL Business Case Studies
+
+### 🤝 Connect With Me
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/sami-ajam-khan-76b253372/)
