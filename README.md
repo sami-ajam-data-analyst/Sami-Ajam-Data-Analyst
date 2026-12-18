@@ -137,34 +137,5 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 
 <p align="center"><i>Analyze. Visualize. Learn. Improve.</i></p>
 
-this is my readme code make a little replace currently learnibg section by the which shows not learnig but skilled
-and replace SQL Server By MicroSoft SQL Server
-And make sure there sjould nit be another cahne accept this
-I have made only the two requested changes. Everything else, including formatting, badges, links, headings, and project descriptions, remains unchanged.
-
-1. Replace Currently Learning with Technical Expertise
-💼 Technical Expertise
-SQL and Business Problem Solving.
-
-Python for Data Analysis.
-
-Power BI DAX and Data Modeling.
-
-Data Storytelling and Business Intelligence.
-
-End-to-End Data Analytics Projects.
-
-2. Replace SQL Server with Microsoft SQL Server
-In your Projects section, change:
-
-### 🗄️ SQL Server – Business Data Analysis
-To:
-
-### 🗄️ Microsoft SQL Server – Business Data Analysis
-No other changes are required.
 
 
-
-
-
-⋮⋮⋮⋮
