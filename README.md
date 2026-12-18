@@ -42,11 +42,18 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 
 ### 🗄️ Database Management
 
-\<p>   \<a href="[https://www.microsoft.com/en-us/sql-server](https://www.microsoft.com/en-us/sql-server)">\<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="Microsoft SQL Server"/>\</a>   \<a href="[https://learn.microsoft.com/en-us/ssms/](https://learn.microsoft.com/en-us/ssms/)">\<img src="[https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="SSMS"/>\</a> \</p>
+\<p>
+&#x20; \<a href="[https://www.microsoft.com/en-us/sql-server](https://www.microsoft.com/en-us/sql-server)">\<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="Microsoft SQL Server"/>\</a>
+&#x20; \<a href="[https://learn.microsoft.com/en-us/ssms/](https://learn.microsoft.com/en-us/ssms/)">\<img src="[https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="SSMS"/>\</a>
+\</p>
 
 ### 📊 Data Analysis & Visualization
 
-\<p>   \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)">\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>\</a>   \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)">\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>\</a>   \<a href="[https://www.tableau.com/](https://www.tableau.com/)">\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" alt="Tableau"/>\</a> \</p>
+\<p>
+&#x20; \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)">\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>\</a>
+&#x20; \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)">\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>\</a>
+&#x20; \<a href="[https://www.tableau.com/](https://www.tableau.com/)">\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" alt="Tableau"/>\</a>
+\</p>
 
 ### 🐍 Python Libraries
 
