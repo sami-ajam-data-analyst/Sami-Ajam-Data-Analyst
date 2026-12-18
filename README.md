@@ -156,7 +156,7 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 
 ## 🧪 SQL Sample
 
-A typical type of query I practice — ranking items by revenue within each category using a CTE and a window function:
+1.A typical type of query I practice — ranking items by revenue within each category using a CTE and a window function:
 
 ```sql
 WITH CategorySales AS (
@@ -174,8 +174,22 @@ SELECT
     RANK() OVER (PARTITION BY Category ORDER BY TotalRevenue DESC) AS RevenueRank
 FROM CategorySales;
 ```
+2.Used a derived table to retrieve sales order details, including SalesOrderID, OrderDate, TotalDue, OrderYear, and OrderMonth.  
+Applied `YEAR()` and `MONTH()` functions to extract year and month from the order date.  
+Filtered the results to display only sales orders placed in 2013 using the `WHERE` clause.
 
----
+SELECT SalesOrderID,
+OrderDate,
+OrderYear,
+OrderMonth,
+TotalDue
+FROM (SELECT SalesorderID,
+             OrderDate,
+             Year(OrderDate) AS OrderYear,
+             MONTH(Orderdate) AS OrderMonth,
+             TotalDue
+             FROM Sales.SalesOrderHeader) AS Order_Details
+WHERE OrderYear = 2013
 
 ## 📚 Technical Expertise
 
