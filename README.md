@@ -42,32 +42,19 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 
 ### 🗄️ Database Management
 
-\<p>
-&#x20; \<a href="[https://www.microsoft.com/en-us/sql-server](https://www.microsoft.com/en-us/sql-server)">\<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="Microsoft SQL Server"/>\</a>
-&#x20; \<a href="[https://learn.microsoft.com/en-us/ssms/](https://learn.microsoft.com/en-us/ssms/)">\<img src="[https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="SSMS"/>\</a>
-\</p>
+\<p>   \<a href="[https://www.microsoft.com/en-us/sql-server](https://www.microsoft.com/en-us/sql-server)">\<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="Microsoft SQL Server"/>\</a>   \<a href="[https://learn.microsoft.com/en-us/ssms/](https://learn.microsoft.com/en-us/ssms/)">\<img src="[https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/SSMS-512BD4?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="SSMS"/>\</a> \</p>
 
 ### 📊 Data Analysis & Visualization
 
-\<p>
-&#x20; \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)">\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>\</a>
-&#x20; \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)">\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>\</a>
-&#x20; \<a href="[https://www.tableau.com/](https://www.tableau.com/)">\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" alt="Tableau"/>\</a>
-\</p>
+\<p>   \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)">\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>\</a>   \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)">\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>\</a>   \<a href="[https://www.tableau.com/](https://www.tableau.com/)">\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" alt="Tableau"/>\</a> \</p>
 
 ### 🐍 Python Libraries
 
-\<p>
-&#x20; \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>\</a>
-&#x20; \<a href="[https://numpy.org/](https://numpy.org/)">\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>\</a>
-&#x20; \<a href="[https://matplotlib.org/](https://matplotlib.org/)">\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" alt="Matplotlib"/>\</a>
-\</p>
+\<p>   \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>\</a>   \<a href="[https://numpy.org/](https://numpy.org/)">\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>\</a>   \<a href="[https://matplotlib.org/](https://matplotlib.org/)">\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" alt="Matplotlib"/>\</a> \</p>
 
 ### ⚙️ Development & Productivity Tools
 
-\<p>
-&#x20; \<a href="[https://github.com/](https://github.com/)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
-&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>\</a>
+\<p>   \<a href="[https://github.com/](https://github.com/)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>\</a>
 
 ---
 
@@ -110,7 +97,7 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 
 ## 💼 Technical Expertise
 
-- Advanced SQL and Business Problem Solving.
+- SQL and Business Problem Solving.
 - Python for Data Analysis.
 - Power BI DAX and Data Modeling.
 - Data Storytelling and Business Intelligence.
