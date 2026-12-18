@@ -3,7 +3,7 @@
 <h3 align="center">Aspiring Data Analyst | SQL | Python | Excel | Power BI | Tableau</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Turning+Data+into+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel+%7C+Tableau+%7C+Statistics;Learning+Through+Real+World+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Turning+Data+into+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel+%7C+Tableau+%7C+Stats;Learning+Through+Real+World+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
