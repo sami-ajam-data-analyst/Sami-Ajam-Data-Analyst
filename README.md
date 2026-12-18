@@ -191,6 +191,7 @@ FROM (SELECT SalesorderID,
              FROM Sales.SalesOrderHeader) AS Order_Details
 WHERE OrderYear = 2013
 
+
 ## 📚 Technical Expertise
 
 - Advanced SQL and Business Problem Solving.
