@@ -122,22 +122,6 @@ I enjoy working with data to discover patterns, generate meaningful insights, an
 - **Tools:** Power BI, Power Query, DAX, Excel/CSV
 - 🔗 [View Repository](https://github.com/sami-ajam-data-analyst?tab=repositories)
 
-### 🗄️ Microsoft SQL Server – Business Data Analysis
-- **Goal:** Solve business questions by querying relational datasets.
-- Practiced SQL queries using business-related datasets.
-- Applied joins, subqueries, CTEs, and window functions.
-- Used aggregate functions and analytical queries to solve business problems.
-- **Tools:** Microsoft SQL Server, SSMS, T-SQL
-- 🔗 [View Repository](https://github.com/sami-ajam-data-analyst?tab=repositories)
-
-### 🐍 Python – Data Analysis & Automation
-- **Goal:** Automate data preparation and explore datasets quickly.
-- Practicing data manipulation using Python.
-- Exploring Pandas and NumPy for data analysis.
-- Working on beginner-friendly data analysis and automation projects.
-- **Tools:** Python, Pandas, NumPy, Matplotlib, VS Code
-- 🔗 [View Repository](https://github.com/sami-ajam-data-analyst?tab=repositories)
-
 ---
 
 ## 🔄 My Data Analysis Workflow
